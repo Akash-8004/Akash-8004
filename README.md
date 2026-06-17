@@ -68,7 +68,7 @@ I have interned at **HiRekruit** (AI Interview & Assessment Agent), **Testriq QA
 
 ### Languages
 
-[![Python](https://skillicons.dev/icons?i=python,js,java,cpp,cs,html,css)](https://skillicons.dev)
+[![Python](https://skillicons.dev/icons?i=python,js,java)](https://skillicons.dev)
 
 <br>
 
@@ -306,19 +306,6 @@ Built a web-based Vehicle Requisition System for a government nuclear facility w
 ### India AI Mission
 
 [![LLM Foundations](https://img.shields.io/badge/LLM_For_Young_Developers-Foundational_Course-6A0DAD?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/Akash-8004)
-
-</div>
-
----
-
-## Coding Profiles
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Akash-8004)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Coding%20Practice-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/Akash-8004)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Challenges-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/Akash-8004)
-[![CodeChef](https://img.shields.io/badge/CodeChef-Competitive%20Programming-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/Akash_8004)
 
 </div>
 
