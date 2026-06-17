@@ -1,8 +1,10 @@
-![Header](https://capsule-render.vercel.app/api?type=waves&color=gradient&customColorList=6,30,35&height=200&section=header&text=Akash%20Yadav&fontSize=42&fontColor=fff&animation=twinkling)
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=9F7AEA&center=true&vCenter=true&width=900&lines=AI%2FML+Engineer+%7C+Full-Stack+Developer;Building+Production-Grade+LLM+Applications;RAG+Pipelines+%7C+Multi-Agent+Systems;Prompt+Engineering+%7C+LLM+Evaluation)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A0DAD,100:9F7AEA&height=200&section=header&text=Akash%20Yadav&fontSize=50&fontAlignY=40&fontColor=fff&animation=twinkling&wave=1&waveHeight=5" width="100%"/>
+
+<br>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=9F7AEA&center=true&vCenter=true&width=900&lines=AI%2FML+Engineer+%7C+Full-Stack+Developer;Building+Production-Grade+LLM+Applications;RAG+Pipelines+%7C+Multi-Agent+Systems;Prompt+Engineering+%7C+LLM+Evaluation)](https://git.io/typing-svg)
 
 <br>
 
@@ -328,7 +330,7 @@ Built a web-based Vehicle Requisition System for a government nuclear facility w
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akash-8004&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=9F7AEA&icon_color=6A0DAD&text_color=c9d1d9&count_private=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Akash-8004&theme=radical&hide_border=true&background=0D1117&ring=9F7AEA&fire=6A0DAD&currStreakLabel=9F7AEA)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Akash-8004&theme=dark&hide_border=true&background=0D1117&ring=9F7AEA&fire=6A0DAD&currStreakLabel=9F7AEA&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=6A0DAD)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akash-8004&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=9F7AEA&text_color=c9d1d9&langs_count=8)
 
@@ -340,7 +342,7 @@ Built a web-based Vehicle Requisition System for a government nuclear facility w
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Akash-8004&theme=radical&no-frame=true&column=7&margin-w=15&margin-h=15)
+![Trophies](https://github-profile-trophy-gamma.vercel.app/?username=Akash-8004&theme=onedark&no-frame=true&column=4&margin-w=10&margin-h=10&title=MultiLabel&rank=-C,-B,-A,-S,-SS)
 
 </div>
 
@@ -351,16 +353,6 @@ Built a web-based Vehicle Requisition System for a government nuclear facility w
 <div align="center">
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Akash-8004&theme=react&hide_border=true&area=true&bg_color=0d1117&color=9F7AEA&line=6A0DAD&point=FFFFFF)
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-![Snake animation](https://github.com/Akash-8004/Akash-8004/blob/output/github-contribution-grid-snake.svg)
 
 </div>
 
@@ -411,6 +403,6 @@ Open To:
 
 <br>
 
-![Footer](https://capsule-render.vercel.app/api?type=waves&color=gradient&customColorList=6,30,35&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=fff&animation=twinkling)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A0DAD,100:9F7AEA&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontAlignY=65&fontColor=fff&animation=twinkling&wave=1&waveHeight=5&reversal=true" width="100%"/>
 
 </div>
